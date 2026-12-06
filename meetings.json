@@ -14,6 +14,20 @@
   },
   "meetings": [
     {
+      "date": "2026-12-13",
+      "ep": 15,
+      "level": "A1",
+      "emoji": "🌦️",
+      "title": "날씨 이야기",
+      "es": "¿Qué tiempo hace hoy?",
+      "duration": "15:14",
+      "youtube": "3dx5ktyTCqM",
+      "pdf": "workbook.pdf",
+      "workbookHtml": "workbook.html",
+      "topics": ["hace sol · hace calor · hace frío · hace viento", "está nublado · llueve · nieva", "me encanta · prefiero · no me gusta tanto", "사계절 · en verano hace calor", "cuando llueve… · si hace sol…", "우리 도시의 날씨 5~7문장으로 말하기"],
+      "notice": "A1 학습 순서 9주차예요. 이번 주에는 오늘 날씨, 좋아하는 날씨와 계절, 비 오는 날에 하는 일을 스페인어로 말해 봐요. 15분이라 1–6번, 7–11번 두 번에 나눠 들어도 좋아요. 교재 마지막 장의 '우리 도시의 날씨'를 채워 오시면 모임에서 한 명씩 발표해 볼게요!"
+    },
+    {
       "date": "2026-12-06",
       "ep": 13,
       "level": "A1",
