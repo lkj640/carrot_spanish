@@ -14,6 +14,20 @@
   },
   "meetings": [
     {
+      "date": "2026-12-20",
+      "ep": 22,
+      "level": "A1",
+      "emoji": "🏡",
+      "title": "우리 집 소개하기",
+      "es": "¿Vives en una casa o en un piso?",
+      "duration": "8:13",
+      "youtube": "WbPHR-Djkew",
+      "pdf": "workbook.pdf",
+      "workbookHtml": "workbook.html",
+      "topics": ["Vivo en una casa / en un piso", "Mi casa es grande · Mi piso es pequeño", "tiene · hay · Mi casa tiene tres habitaciones", "집 안의 공간 · el salón, la cocina, el baño, el balcón, el jardín", "Mi habitación favorita es… · En mi habitación hay…", "우리 집을 다섯 문장으로 말하기"],
+      "notice": "A1 학습 순서 10주차, 3단계 '집과 학교'를 시작해요. 이번 주에는 어디에 사는지, 집이 큰지 작은지, 방이 몇 개인지, 제일 좋아하는 공간이 어디인지 스페인어로 말해 봐요. 8분짜리라 한 번에 끝까지 들을 수 있어요. 교재 마지막 장의 '우리 집 다섯 문장'을 채워 오시면 모임에서 한 명씩 발표해 볼게요!"
+    },
+    {
       "date": "2026-12-13",
       "ep": 15,
       "level": "A1",
