@@ -76,10 +76,10 @@ h2.secT{font-size:16px;margin:26px 0 8px;padding-bottom:4px;border-bottom:2px so
 .line.S{background:var(--s)}.line.M{background:var(--m)}
 .line.active{border-color:var(--act);box-shadow:0 0 0 3px color-mix(in srgb,var(--act) 30%,transparent)}
 .line.active .es::before{content:"▶ ";color:var(--act)}
-.who{flex:0 0 50px;font-weight:700;font-size:13px;display:flex;flex-direction:column}
+.who{flex:0 0 50px;font-weight:700;font-size:calc(13px * var(--z));display:flex;flex-direction:column}
 .S .who{color:var(--sc)}.M .who{color:var(--mc)}
 .ts{font-weight:400;font-size:12px;color:var(--mut);font-variant-numeric:tabular-nums}
-.es{font-weight:600;font-size:16px}.ko{color:var(--mut);font-size:14.5px;margin-top:2px}
+.es{font-weight:600;font-size:calc(16px * var(--z))}.ko{color:var(--mut);font-size:calc(14.5px * var(--z));margin-top:2px}
 body.noko .ko{display:none}
 .bar{position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--bar);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid var(--line);padding:4px 14px calc(6px + env(safe-area-inset-bottom))}
 .bar-in{max-width:760px;margin:0 auto}
@@ -88,12 +88,7 @@ body.noko .ko{display:none}
 .ctrl button{font:inherit;border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:999px;width:28px;height:28px;font-size:11px;cursor:pointer;flex:0 0 auto;display:flex;align-items:center;justify-content:center}
 .ctrl button.play{background:var(--red);border-color:var(--red);color:#fff;width:32px;height:32px;font-size:12px}
 .time{font-size:12px;font-variant-numeric:tabular-nums;color:var(--mut);flex:0 0 auto;min-width:34px;text-align:center}
-input[type=range]{flex:1;min-width:0;height:18px;margin:0;background:transparent;-webkit-appearance:none;appearance:none;cursor:pointer;--p:0%}
-input[type=range]::-webkit-slider-runnable-track{height:2px;border-radius:99px;background:linear-gradient(var(--red),var(--red)) 0/var(--p) 100% no-repeat,var(--line)}
-input[type=range]::-moz-range-track{height:2px;border-radius:99px;background:var(--line)}
-input[type=range]::-moz-range-progress{height:2px;border-radius:99px;background:var(--red)}
-input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:10px;height:10px;border-radius:50%;background:var(--red);border:0;margin-top:-4px}
-input[type=range]::-moz-range-thumb{width:10px;height:10px;border-radius:50%;background:var(--red);border:0}
+input[type=range]{flex:1;min-width:0;accent-color:var(--red);height:16px;margin:0;cursor:pointer}
 .ctrl select{font:inherit;font-size:13px;background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:8px;height:26px;padding:0 4px;flex:0 0 auto}
 @media (max-width:420px){.ctrl .skip{display:none}}
 /* workbook */
@@ -105,10 +100,10 @@ input[type=range]::-moz-range-thumb{width:10px;height:10px;border-radius:50%;bac
 .vtools button{font:inherit;font-size:14px;font-weight:600;height:38px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--fg);cursor:pointer}
 .vtools button[aria-pressed=true]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
 .vprog{font-size:13.5px;color:var(--mut);margin:0 2px}
-.vgroup h3{font-size:15px;margin:22px 0 6px}
+.vgroup h3{font-size:calc(15px * var(--z));margin:22px 0 6px}
 .vrow{display:flex;align-items:center;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-bottom:6px}
-.vrow .w{font-weight:700;flex:1 1 50%}
-.vrow .m{flex:1 1 50%;color:var(--mut);font-size:14.5px}
+.vrow .w{font-weight:700;flex:1 1 50%;font-size:calc(16px * var(--z))}
+.vrow .m{flex:1 1 50%;color:var(--mut);font-size:calc(14.5px * var(--z))}
 body.hidemean .vrow:not(.peek) .m{color:transparent;background:var(--line);border-radius:6px}
 .vrow input{width:22px;height:22px;accent-color:var(--grn);flex:0 0 auto}
 .vrow.done{opacity:.55}
@@ -134,5 +129,13 @@ body.undone .vrow.done{display:none}
 .wk.cur{background:var(--red-soft);outline:2px solid var(--red)}.wk.cur .st{color:var(--red)}.wk.cur .n{color:var(--red)}
 .plist{display:block;text-align:center;margin-top:12px}
 
-/* 재생 바: 현재 문장·시간 글자 숨김 (2026-12-15) */
-.bar .now,.bar .time{display:none}
+/* 재생 바: 현재 문장 숨김, 시간은 넓은 화면에서만 (2026-12-15, chungho-spanish와 같은 모양) */
+.bar .now{display:none}
+.bar .time{font-size:12px;font-variant-numeric:tabular-nums;color:var(--mut);flex:0 0 auto}
+@media (max-width:520px){.bar .time{display:none}}
+/* 글자 크기 */
+:root{--z:1}
+.fsz{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--mut);margin:10px 0 0}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:999px;overflow:hidden}
+.seg button{font:inherit;border:0;background:var(--bg);color:var(--fg);padding:5px 12px;cursor:pointer;font-size:13px}
+.seg button[aria-pressed=true]{background:var(--red);color:#fff}

@@ -174,6 +174,13 @@
   $("seek").addEventListener("input", e => { seeking = true; $("cur").textContent = fmt(+e.target.value); const d = +e.target.max; e.target.style.setProperty("--p", (d ? +e.target.value / d * 100 : 0) + "%"); });
   $("seek").addEventListener("change", e => { E.seek(+e.target.value); seeking = false; loopIdx = idxAt(+e.target.value); });
   $("rate").onchange = e => E.rate(+e.target.value);
+  // 글자 크기 (보통 · 크게 · 아주 크게) — 대본·단어장에 적용, 기기에 저장
+  const setZoom = z => {
+    document.documentElement.style.setProperty("--z", z);
+    $("fseg").querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", +b.dataset.z === z));
+  };
+  setZoom(store.get("cs_zoom", 1));
+  $("fseg").onclick = e => { const b = e.target.closest("[data-z]"); if (b) { store.set("cs_zoom", +b.dataset.z); setZoom(+b.dataset.z); } };
   $("optKo").checked = store.get("cs_ko", true);
   document.body.classList.toggle("noko", !$("optKo").checked);
   $("optKo").onchange = e => { document.body.classList.toggle("noko", !e.target.checked); store.set("cs_ko", e.target.checked); };
