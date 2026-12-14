@@ -133,3 +133,6 @@ body.undone .vrow.done{display:none}
 .wk.done .t{color:var(--mut)}
 .wk.cur{background:var(--red-soft);outline:2px solid var(--red)}.wk.cur .st{color:var(--red)}.wk.cur .n{color:var(--red)}
 .plist{display:block;text-align:center;margin-top:12px}
+
+/* 재생 바: 현재 문장·시간 글자 숨김 (2026-12-15) */
+.bar .now,.bar .time{display:none}
