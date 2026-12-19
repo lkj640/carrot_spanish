@@ -20,7 +20,7 @@
   const mats = mm.extras && mm.extras.length ? [{ href: `meeting.html?d=${mm.date}`, on: !ex, label: `${mm.emoji || ""} 자료 1 · Ep.${mm.ep}` },
     ...mm.extras.map((e, i) => ({ href: `meeting.html?d=${mm.date}&x=${encodeURIComponent(e.id)}`, on: ex === e, label: `${e.emoji || "📎"} 자료 ${i + 2}${e.short ? " · " + e.short : ""}` }))] : [];
   $("hero").innerHTML = `<span class="chip yel">${esc(channel)}${ex ? "" : " · Ep." + esc(m.ep)} · ${esc(m.level || "A1")}${m.duration ? " · " + esc(m.duration) : ""}</span>
-    <h1>${esc(m.emoji || "")} ${esc(m.title)}</h1><div class="es">${esc(m.es || "")}</div>
+    <h1>${esc(m.emoji || "")} ${esc(m.title)}</h1><div class="es">${ES.html(m.es || "")}</div>
     ${mats.length ? `<nav class="mats">${mats.map(x => `<a href="${x.href}"${x.on ? ' aria-current="page"' : ""}>${esc(x.label)}</a>`).join("")}</nav>` : ""}`;
   // 교재가 없는 자료는 교재 탭을 숨겨요.
   if (!m.pdf && !m.workbookHtml && !m.pages) document.querySelector('.tabs [data-tab="book"]').remove();
@@ -46,7 +46,7 @@
     opts += `<option value="${si}">${esc(s.title)}</option>`;
     for (const l of s.lines) {
       html += `<div class="line ${l.s}" data-i="${n++}" data-t="${l.t}"><div class="who">${esc(who[l.s] || l.s)}<span class="ts">${fmt(l.t)}</span></div>
-        <div class="txt"><div class="es">${esc(l.es)}</div><div class="ko">${esc(l.ko)}</div></div></div>`;
+        <div class="txt"><div class="es">${ES.html(l.es)}</div><div class="ko">${esc(l.ko)}</div></div></div>`;
     }
   });
   $("lines").innerHTML = html;
@@ -181,6 +181,9 @@
   };
   setZoom(store.get("cs_zoom", 1));
   $("fseg").onclick = e => { const b = e.target.closest("[data-z]"); if (b) { store.set("cs_zoom", +b.dataset.z); setZoom(+b.dataset.z); } };
+  $("optSt").checked = store.get("cs_stress", true);
+  document.body.classList.toggle("nost", !$("optSt").checked);
+  $("optSt").onchange = e => { document.body.classList.toggle("nost", !e.target.checked); store.set("cs_stress", e.target.checked); };
   $("optKo").checked = store.get("cs_ko", true);
   document.body.classList.toggle("noko", !$("optKo").checked);
   $("optKo").onchange = e => { document.body.classList.toggle("noko", !e.target.checked); store.set("cs_ko", e.target.checked); };
@@ -228,7 +231,7 @@
     g.rows.forEach(([w, mean], ri) => {
       const id = gi + "-" + ri;
       vh += `<label class="vrow${known.has(id) ? " done" : ""}" data-id="${id}"><input type="checkbox"${known.has(id) ? " checked" : ""} aria-label="외웠어요">
-        <span class="w">${esc(w)}</span><span class="m">${esc(mean)}</span></label>`;
+        <span class="w">${ES.html(w)}</span><span class="m">${esc(mean)}</span></label>`;
     });
     vh += "</div>";
   });
