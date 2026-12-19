@@ -140,6 +140,6 @@ body.undone .vrow.done{display:none}
 .seg button{font:inherit;border:0;background:var(--bg);color:var(--fg);padding:5px 12px;cursor:pointer;font-size:13px}
 .seg button[aria-pressed=true]{background:var(--red);color:#fff}
 /* 강세 표시 · 숫자 읽기 (2026-12-19) */
-b.st{font-weight:inherit;color:var(--red);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
+b.st{font-weight:inherit;color:#d6336c;text-decoration:underline;text-decoration-color:#d6336c;text-decoration-thickness:3px;text-underline-offset:4px;text-decoration-skip-ink:none}
 body.nost b.st{color:inherit;text-decoration:none}
 .nw{font-weight:500;color:var(--mut);font-size:.88em;margin-left:1px}
