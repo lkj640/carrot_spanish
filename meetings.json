@@ -14,6 +14,20 @@
   },
   "meetings": [
     {
+      "date": "2026-12-27",
+      "ep": 9,
+      "level": "A1",
+      "emoji": "🏫",
+      "title": "우리 학교",
+      "es": "¿Cómo es tu escuela?",
+      "duration": "12:56",
+      "youtube": "OFBu3FQlcew",
+      "pdf": "workbook.pdf",
+      "workbookHtml": "workbook.html",
+      "topics": ["Mi escuela es grande · hay · tiene", "교실과 선생님 · ¿Cuántos estudiantes hay?", "과목 · Mi asignatura favorita es…", "me gusta / me gustan", "가방 속 물건 · Llevo un cuaderno, un lápiz…", "학교의 하루 · llego, juego, vuelvo, hago mis deberes"],
+      "notice": "A1 학습 순서 11주차, 3단계 '집과 학교'의 두 번째 시간이에요. 이번 주에는 우리 학교와 교실, 좋아하는 과목, 가방 속 물건, 학교의 하루를 스페인어로 말해 봐요. 학생이 아니어도 예전 학교나 지금 다니는 곳으로 말하면 돼요. 교재 마지막 장의 '우리 학교'를 채워 오세요!"
+    },
+    {
       "date": "2026-12-20",
       "ep": 22,
       "level": "A1",
