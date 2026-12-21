@@ -1,5 +1,5 @@
 (async () => {
-  const { esc, fmtDate, store, load } = CS;
+  const { esc, cap, fmtDate, store, load } = CS;
   const $ = id => document.getElementById(id);
   const fmt = t => { t = Math.max(0, t | 0); return (t / 60 | 0) + ":" + String(t % 60).padStart(2, "0"); };
 
@@ -11,14 +11,14 @@
   // 추가 자료: meeting.html?d=날짜&x=자료id → meetings/<날짜>/<자료id>/data.json
   const ex = mm && qs.get("x") ? (mm.extras || []).find(e => e.id === qs.get("x")) : null;
   const m = ex ? { date: mm.date, ep: mm.ep, ...ex } : mm;
-  if (!m || (qs.get("x") && !ex)) { $("hero").innerHTML = '<h1>모임을 찾을 수 없어요</h1><p><a href="./">홈으로 돌아가기</a></p>'; document.querySelectorAll(".pane,.bar,.tabs").forEach(e => e.remove()); return; }
+  if (!m || (qs.get("x") && !ex)) { $("hero").innerHTML = '<h1>No encontramos esta reunión</h1><p><a href="./">Volver al inicio</a></p>'; document.querySelectorAll(".pane,.bar,.tabs").forEach(e => e.remove()); return; }
   const base = `meetings/${m.date}/` + (ex ? ex.id + "/" : "");
   const channel = m.channel || "Easy Spanish Podcast";
-  document.title = `${fmtDate(m.date)} · ${m.title} · 당근 스페인어 스터디`;
-  $("ttl").textContent = `${fmtDate(m.date)} · ` + (ex ? `자료 ${mm.extras.indexOf(ex) + 2}` : `Ep.${m.ep}`);
+  document.title = `${m.title} · ${fmtDate(m.date)} · Club de español Danggeun`;
+  $("ttl").textContent = `${cap(fmtDate(m.date))} · ` + (ex ? `Material ${mm.extras.indexOf(ex) + 2}` : `Ep.${m.ep}`);
   // 같은 모임의 자료(본 자료 + 추가 자료) 사이를 오가는 버튼
-  const mats = mm.extras && mm.extras.length ? [{ href: `meeting.html?d=${mm.date}`, on: !ex, label: `${mm.emoji || ""} 자료 1 · Ep.${mm.ep}` },
-    ...mm.extras.map((e, i) => ({ href: `meeting.html?d=${mm.date}&x=${encodeURIComponent(e.id)}`, on: ex === e, label: `${e.emoji || "📎"} 자료 ${i + 2}${e.short ? " · " + e.short : ""}` }))] : [];
+  const mats = mm.extras && mm.extras.length ? [{ href: `meeting.html?d=${mm.date}`, on: !ex, label: `${mm.emoji || ""} Material 1 · Ep.${mm.ep}` },
+    ...mm.extras.map((e, i) => ({ href: `meeting.html?d=${mm.date}&x=${encodeURIComponent(e.id)}`, on: ex === e, label: `${e.emoji || "📎"} Material ${i + 2}${e.short ? " · " + e.short : ""}` }))] : [];
   $("hero").innerHTML = `<span class="chip yel">${esc(channel)}${ex ? "" : " · Ep." + esc(m.ep)} · ${esc(m.level || "A1")}${m.duration ? " · " + esc(m.duration) : ""}</span>
     <h1>${esc(m.emoji || "")} ${esc(m.title)}</h1><div class="es">${ES.html(m.es || "")}</div>
     ${mats.length ? `<nav class="mats">${mats.map(x => `<a href="${x.href}"${x.on ? ' aria-current="page"' : ""}>${esc(x.label)}</a>`).join("")}</nav>` : ""}`;
@@ -40,13 +40,13 @@
   // ---------- 대본 ----------
   const data = await fetch(base + "data.json").then(r => r.json());
   const who = Object.assign({ S: "Sofía", M: "Mateo" }, data.speakers);
-  let html = "", opts = '<option value="">📍 구간으로 이동…</option>', n = 0;
+  let html = "", opts = '<option value="">📍 Ir a una sección…</option>', n = 0;
   data.sections.forEach((s, si) => {
     html += `<h2 class="secT" id="sec${si}">${esc(s.title)}</h2>`;
     opts += `<option value="${si}">${esc(s.title)}</option>`;
     for (const l of s.lines) {
       html += `<div class="line ${l.s}" data-i="${n++}" data-t="${l.t}"><div class="who">${esc(who[l.s] || l.s)}<span class="ts">${fmt(l.t)}</span></div>
-        <div class="txt"><div class="es">${ES.html(l.es)}</div><div class="ko">${esc(l.ko)}</div></div></div>`;
+        <div class="txt"><div class="es">${ES.html(l.es)}</div><div class="ko" lang="ko">${esc(l.ko)}</div></div></div>`;
     }
   });
   $("lines").innerHTML = html;
@@ -86,7 +86,7 @@
       window.onYouTubeIframeAPIReady = () => {
         yt = new YT.Player("yt", {
           videoId: m.youtube, host: "https://www.youtube-nocookie.com",
-          playerVars: { playsinline: 1, rel: 0, modestbranding: 1 },
+          playerVars: { playsinline: 1, rel: 0, modestbranding: 1, hl: "es" },
           events: {
             onReady: () => { ytReady = true; E.rate(+$("rate").value); res(); },
             onStateChange: e => { ytState = e.data; updPlayBtn(); },
@@ -103,7 +103,7 @@
   function watchIOS() {
     setTimeout(() => {
       if (mode === "yt" && ytState !== 1 && ytState !== 3) {
-        $("srcHint").innerHTML = "⚠ 재생이 시작되지 않으면 <b>위 영상 화면의 ▶를 한 번 직접 눌러</b> 주세요. 그다음부터는 문장을 누르면 바로 재생돼요.";
+        $("srcHint").innerHTML = "⚠ Si no empieza, <b>toca una vez el ▶ del vídeo</b>. Después, puedes tocar las frases.";
         $("ytbox").scrollIntoView({ behavior: "smooth", block: "center" });
       }
     }, 1500);
@@ -116,8 +116,8 @@
     document.querySelectorAll("#srcSel button").forEach(b => b.setAttribute("aria-pressed", b.dataset.src === mode));
     $("ytbox").style.display = mode === "yt" ? "" : "none";
     $("srcHint").innerHTML = mode === "yt"
-      ? `유튜브 공식 영상(<a href="https://www.youtube.com/watch?v=${esc(m.youtube)}" target="_blank" rel="noopener">${esc(channel)}</a>)으로 재생해요. 화면을 끄면 멈출 수 있어요.`
-      : "MP3로 재생해요. 화면을 꺼도 계속 들을 수 있어요.";
+      ? `Vídeo oficial de YouTube (<a href="https://www.youtube.com/watch?v=${esc(m.youtube)}" target="_blank" rel="noopener">${esc(channel)}</a>). Si apagas la pantalla, puede parar.`
+      : "Audio MP3. Puedes escuchar con la pantalla apagada.";
     if (mode === "mp3" && !au.src) au.src = base + m.audio;
     if (mode === "yt") ensureYT();
     if (t > 0) E.seek(t).then(() => wasPlaying && E.play());
@@ -148,7 +148,7 @@
   function updPlayBtn() {
     const p = E.paused();
     $("btnPlay").textContent = p ? "▶" : "❚❚";
-    $("btnPlay").setAttribute("aria-label", p ? "재생" : "일시정지");
+    $("btnPlay").setAttribute("aria-label", p ? "Reproducir" : "Pausar");
   }
   setInterval(() => {
     const t = E.time(), d = E.dur();
@@ -160,7 +160,7 @@
     setActive(idxAt(t));
   }, 200);
   ["play", "pause", "ended"].forEach(ev => au.addEventListener(ev, updPlayBtn));
-  au.addEventListener("error", () => { if (mode === "mp3") $("now").textContent = "⚠ 음성 파일을 불러오지 못했어요. 유튜브로 듣기를 이용해 주세요."; });
+  au.addEventListener("error", () => { if (mode === "mp3") $("now").textContent = "⚠ No se puede cargar el audio. Usa YouTube, por favor."; });
 
   async function playLine(i) {
     i = Math.max(0, Math.min(lines.length - 1, i));
@@ -184,7 +184,7 @@
   $("optSt").checked = store.get("cs_stress", true);
   document.body.classList.toggle("nost", !$("optSt").checked);
   $("optSt").onchange = e => { document.body.classList.toggle("nost", !e.target.checked); store.set("cs_stress", e.target.checked); };
-  $("optKo").checked = store.get("cs_ko", true);
+  $("optKo").checked = store.get("cs_ko", false);
   document.body.classList.toggle("noko", !$("optKo").checked);
   $("optKo").onchange = e => { document.body.classList.toggle("noko", !e.target.checked); store.set("cs_ko", e.target.checked); };
   $("optLoop").onchange = e => { loopIdx = e.target.checked ? Math.max(cur, 0) : -1; };
@@ -197,11 +197,11 @@
   let bookLoaded = false;
   async function loadBook() {
     if (bookLoaded) return; bookLoaded = true;
-    $("wbtools").innerHTML = m.pdf ? `<a class="btn ghost" href="${base + m.pdf}" target="_blank" rel="noopener">📄 PDF 열기</a>
-      <a class="btn primary" href="${base + m.pdf}" download="스페인어_교재_${m.date}_Ep${m.ep}.pdf">⬇ PDF 저장</a>` : "";
+    $("wbtools").innerHTML = m.pdf ? `<a class="btn ghost" href="${base + m.pdf}" target="_blank" rel="noopener">📄 Abrir PDF</a>
+      <a class="btn primary" href="${base + m.pdf}" download="libro_espanol_${m.date}_Ep${m.ep}.pdf">⬇ Guardar PDF</a>` : "";
     const wb = $("wb");
     if (m.workbookHtml) {
-      wb.innerHTML = '<p class="hint">교재를 불러오는 중…</p>';
+      wb.innerHTML = '<p class="hint">Cargando el libro…</p>';
       const src = await fetch(base + m.workbookHtml).then(r => r.text());
       const doc = new DOMParser().parseFromString(src, "text/html");
       const css = [...doc.querySelectorAll("style")].map(s => s.textContent).join("\n").replace(/(^|[}\s,])body\{/g, "$1.wbroot{");
@@ -210,16 +210,16 @@
       root.innerHTML = `<style>${css}.wbroot{padding-top:4px}</style><div class="wbroot">${doc.body.innerHTML}</div>`;
       wb.replaceChildren(host);
       const p = document.createElement("p"); p.className = "hint";
-      p.textContent = "빈칸 문제는 PDF를 인쇄하거나, 노트에 따로 써 보세요. 정답은 교재 맨 뒤 부록에 있어요.";
+      p.textContent = "Haz los ejercicios en el PDF impreso o en tu cuaderno. Las respuestas están al final del libro.";
       wb.prepend(p);
     } else if (m.pages) {
-      let im = '<p class="hint">페이지를 누르면 크게 볼 수 있어요. (두 손가락으로 확대 가능)</p><div class="pages">';
+      let im = '<p class="hint">Toca una página para verla más grande.</p><div class="pages">';
       for (let i = 1; i <= m.pages; i++) {
         const f = `${base}pages/p${String(i).padStart(2, "0")}.jpg`;
-        im += `<a href="${f}" target="_blank" rel="noopener"><img src="${f}" loading="lazy" alt="교재 ${i}쪽"></a>`;
+        im += `<a href="${f}" target="_blank" rel="noopener"><img src="${f}" loading="lazy" alt="Libro, página ${i}"></a>`;
       }
       wb.innerHTML = im + "</div>";
-    } else wb.innerHTML = '<p class="hint">이번 주 교재는 준비 중이에요.</p>';
+    } else wb.innerHTML = '<p class="hint">El libro de esta semana llega pronto.</p>';
   }
 
   // ---------- 단어장 ----------
@@ -230,14 +230,14 @@
     vh += `<div class="vgroup"><h3>${esc(g.title)}</h3>`;
     g.rows.forEach(([w, mean], ri) => {
       const id = gi + "-" + ri;
-      vh += `<label class="vrow${known.has(id) ? " done" : ""}" data-id="${id}"><input type="checkbox"${known.has(id) ? " checked" : ""} aria-label="외웠어요">
-        <span class="w">${ES.html(w)}</span><span class="m">${esc(mean)}</span></label>`;
+      vh += `<label class="vrow${known.has(id) ? " done" : ""}" data-id="${id}"><input type="checkbox"${known.has(id) ? " checked" : ""} aria-label="Aprendida">
+        <span class="w">${ES.html(w)}</span><span class="m" lang="ko">${esc(mean)}</span></label>`;
     });
     vh += "</div>";
   });
   $("vlist").innerHTML = vh;
   const total = document.querySelectorAll(".vrow").length;
-  const prog = () => $("vprog").textContent = `외운 단어 ${known.size} / ${total}개 · 체크한 기록은 이 기기에만 저장돼요.`;
+  const prog = () => $("vprog").textContent = `Palabras aprendidas: ${known.size} / ${total} · Se guardan solo en este dispositivo.`;
   prog();
   $("vlist").addEventListener("change", e => {
     const row = e.target.closest(".vrow"); const id = row.dataset.id;

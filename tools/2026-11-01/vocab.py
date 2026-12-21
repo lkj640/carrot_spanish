@@ -1,5 +1,5 @@
 VOCAB = [
-("묻고 답하기", [
+("Preguntar y responder", [
  ("¿Tu familia es grande o pequeña?", "가족이 많아요, 적어요?"),
  ("Mi familia es grande / pequeña.", "우리 가족은 대가족이에요 / 식구가 적어요."),
  ("¿Cuántas personas hay en tu familia?", "가족이 몇 명이에요?"),
@@ -16,7 +16,7 @@ VOCAB = [
  ("Quiero (mucho) a mi familia.", "가족을 (아주 많이) 사랑해요."),
  ("Háblame de tu familia.", "가족 이야기 좀 해 줘."),
 ]),
-("가족 (La familia)", [
+("La familia", [
  ("la familia", "가족"), ("el padre / papá", "아버지 / 아빠"), ("la madre / mamá", "어머니 / 엄마"),
  ("los padres", "부모님"), ("el hermano", "남자 형제 (형·오빠·남동생)"), ("la hermana", "여자 형제 (누나·언니·여동생)"),
  ("los hermanos", "형제자매"), ("el hijo / la hija", "아들 / 딸"), ("los hijos", "자녀, 아이들"),
@@ -24,22 +24,22 @@ VOCAB = [
  ("los abuelos", "조부모님"), ("hijo único / hija única", "외동아들 / 외동딸 +보너스"),
  ("el tío / la tía", "삼촌·이모·고모 등 +보너스"), ("el esposo / la esposa", "남편 / 아내 +보너스"),
 ]),
-("나의 · 너의 · 그(녀)의", [
+("Mi · tu · su", [
  ("mi padre / mis padres", "나의 아버지 / 나의 부모님"), ("tu madre / tus padres", "너의 어머니 / 너의 부모님"),
  ("su familia", "그(녀)의 가족"), ("la madre de Laura", "라우라의 어머니"),
 ]),
-("동사", [
+("Verbos", [
  ("llamarse → se llama / se llaman", "이름이 …이다 → 그(녀)의 이름은 / 그들의 이름은"),
  ("tener → tengo / tienes / tiene", "가지다 → 나 / 너 / 그(녀)"), ("no tener", "없다"),
  ("vivir con …", "…와 함께 살다"), ("querer a …", "…을 사랑하다 (사람 앞에 a)"),
  ("ser → somos", "…이다 → 우리는 …이다"), ("hay", "…이 있다 (¿Cuántas personas hay?)"),
 ]),
-("숫자 · 크기", [
+("Números y tamaño", [
  ("uno / dos / tres", "1 / 2 / 3"), ("cuatro / cinco / seis", "4 / 5 / 6"),
  ("grande", "큰, 대가족인"), ("pequeño/a", "작은, 식구가 적은"), ("¿Cuántos? / ¿Cuántas?", "몇 명? 몇 개?"),
  ("solo un hermano", "남자 형제 한 명뿐"),
 ]),
-("기타 표현", [
+("Otras expresiones", [
  ("¡Qué coincidencia!", "이런 우연이!"), ("¡Qué nombres bonitos!", "이름이 예쁘네요!"),
  ("Lo dices muy bien", "아주 잘 말하네요"), ("Escucha con atención", "잘 들어 보세요"),
  ("¿Entendido?", "이해했어요?"), ("Has entendido todo", "다 이해했네요"),

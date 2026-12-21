@@ -1,5 +1,5 @@
 VOCAB = [
-('묻고 답하기', [
+('Preguntar y responder', [
  ('¿Dónde vives?', '어디에 살아요?'),
  ('¿Vives en una casa o en un piso?', '주택에 살아요, 아파트에 살아요?'),
  ('¿Tu casa es grande o pequeña?', '집이 커요, 작아요?'),
@@ -8,13 +8,13 @@ VOCAB = [
  ('¿Cuál es tu habitación favorita?', '제일 좋아하는 공간은 어디야?'),
  ('¿Vives solo/a o con familia?', '혼자 살아, 가족과 살아?'),
 ]),
-('집의 종류', [
+('Tipos de casa', [
  ('la casa', '집, 주택'),
  ('el piso', '아파트 (스페인)'),
  ('el apartamento / el departamento', '아파트 (중남미)'),
  ('Vivo en una casa / en un piso.', '주택 / 아파트에 살아요.'),
 ]),
-('집 안의 공간', [
+('Las partes de la casa', [
  ('la habitación', '방, 침실'),
  ('el salón', '거실'),
  ('la cocina', '부엌'),
@@ -23,7 +23,7 @@ VOCAB = [
  ('el jardín', '정원'),
  ('la puerta', '문'),
 ]),
-('가구와 물건', [
+('Muebles y objetos', [
  ('la cama', '침대'),
  ('el armario', '옷장'),
  ('la ventana', '창문'),
@@ -32,7 +32,7 @@ VOCAB = [
  ('la silla', '의자'),
  ('la planta', '식물, 화분'),
 ]),
-('묘사하기', [
+('Describir', [
  ('grande', '큰'),
  ('pequeño / pequeña', '작은'),
  ('cómodo / cómoda', '편안한'),
@@ -40,7 +40,7 @@ VOCAB = [
  ('útil', '유용한, 편리한'),
  ('favorito / favorita', '가장 좋아하는'),
 ]),
-('있다 (tiene · hay · está)', [
+('tiene · hay · está', [
  ('Mi casa tiene tres habitaciones.', '우리 집에는 방이 세 개 있어요.'),
  ('Mi casa no tiene balcón.', '우리 집에는 발코니가 없어요.'),
  ('Hay un jardín.', '정원이 있어요.'),
@@ -48,12 +48,12 @@ VOCAB = [
  ('Detrás de la puerta está el salón.', '문 뒤에 거실이 있어요.'),
  ('También hay una ventana.', '창문도 있어요.'),
 ]),
-('함께 사는 사람', [
+('Con quién vivo', [
  ('Vivo con mi familia.', '가족과 살아요.'),
  ('Vivo solo. / Vivo sola.', '혼자 살아요. (남 / 여)'),
  ('para una persona', '한 사람용'),
 ]),
-('좋아하는 공간 말하기', [
+('Mi lugar favorito', [
  ('Mi habitación favorita es el salón.', '제일 좋아하는 공간은 거실이에요.'),
  ('¿Por qué?', '왜요?'),
  ('Me gusta cocinar y comer.', '요리하고 먹는 걸 좋아해요.'),
@@ -61,7 +61,7 @@ VOCAB = [
  ('Paso mucho tiempo en la cocina.', '부엌에서 시간을 많이 보내요.'),
  ('A veces duermo en el sofá.', '가끔 소파에서 자요.'),
 ]),
-('기타 표현', [
+('Otras expresiones', [
  ('¡Qué bien!', '좋네요!'),
  ('¡Qué lujo!', '호화롭네요!'),
  ('¡Qué bonito!', '예쁘네요!'),

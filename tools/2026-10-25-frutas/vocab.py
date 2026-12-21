@@ -1,5 +1,5 @@
 VOCAB = [
-    ("과일 24개 (성별 관사와 함께 외워요)", [
+    ("24 frutas (con el / la)", [
         ("la fruta", "과일"), ("la manzana", "사과"), ("la naranja", "오렌지"), ("la mandarina", "귤"),
         ("el limón", "레몬"), ("el plátano", "바나나"), ("la piña", "파인애플"), ("el melocotón", "복숭아"),
         ("la ciruela", "자두"), ("el kiwi", "키위"), ("el higo", "무화과"), ("la uva", "포도"),
@@ -8,7 +8,7 @@ VOCAB = [
         ("el albaricoque", "살구"), ("la cereza", "체리"), ("la sandía", "수박"), ("el melón", "멜론"),
         ("el aguacate", "아보카도"), ("la granada", "석류"),
     ]),
-    ("예문 속 표현", [
+    ("Expresiones de los ejemplos", [
         ("al día", "하루에"), ("mantener", "유지하다, 붙잡아 두다"), ("en la lejanía", "멀리"),
         ("el zumo", "주스 (중남미: el jugo)"), ("favorito / favorita", "가장 좋아하는"),
         ("ser de color …", "…색이다"), ("caracterizarse por …", "…이 특징이다"), ("el sabor", "맛"),

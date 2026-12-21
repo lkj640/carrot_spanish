@@ -28,15 +28,17 @@
 3. `meetings.json`의 `meetings` 배열에 항목 추가 (`youtube`에는 영상 ID, 예: `F9zOIHrW88M`)
 4. `git add . && git commit -m "○월 ○일 모임 추가" && git push`
 
+**사이트 언어는 스페인어예요 (2026-12-22부터).** `title`·`topics`·`notice`, `plan.json`, `lines.py`의 소제목(`H`), `vocab.py`의 묶음 제목은 쉬운 스페인어로 써요. 문장 번역(`ko`)과 단어 뜻은 한국어로 두고, 문장 번역은 처음에 꺼져 있어요(‘Traducción al coreano’).
+
 항목 예시:
 ```json
 {
   "date": "2026-11-01", "ep": 7, "level": "A1", "emoji": "🏠",
-  "title": "모임 주제", "es": "대표 스페인어 문장",
+  "title": "Mi escuela", "es": "대표 스페인어 문장",
   "duration": "20:00", "youtube": "영상ID",
   "pdf": "workbook.pdf", "workbookHtml": "workbook.html",
-  "topics": ["배울 내용 1", "배울 내용 2"],
-  "notice": "이번 주 공지 문구"
+  "topics": ["Mi escuela es…", "Las asignaturas"],
+  "notice": "Semana 11 del curso A1. Esta semana hablamos de…"
 }
 ```
 추가 자료(다른 유튜브 영상)를 붙이려면 그 모임 항목에 `"extras"` 배열을 넣어요. 자료는 `meetings/<날짜>/<id>/data.json`에 두고 `meeting.html?d=<날짜>&x=<id>`로 열려요. 공지 카드와 모임 페이지에 '자료 2, 3…'으로 나와요.

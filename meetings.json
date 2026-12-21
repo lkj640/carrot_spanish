@@ -1,16 +1,16 @@
 {
   "site": {
-    "title": "당근 스페인어 스터디",
-    "tagline": "왕초보부터 함께하는 일요일 아침 스페인어",
+    "title": "Club de español Danggeun",
+    "tagline": "Español para principiantes, los domingos por la mañana",
     "source": "Easy Spanish Podcast (YouTube)",
     "sourceUrl": "https://www.youtube.com/channel/UCvqBmDu7Y3e1zFsAx3JVCig"
   },
   "defaults": {
-    "day": "매주 일요일",
-    "time": "오전 10:00",
-    "place": "이디야커피 일산허유재병원",
+    "day": "Todos los domingos",
+    "time": "a las 10:00",
+    "place": "Ediya Coffee, Ilsan Heoyujae (이디야커피 일산허유재병원)",
     "mapUrl": "https://map.naver.com/p/search/%EC%9D%B4%EB%94%94%EC%95%BC%EC%BB%A4%ED%94%BC%20%EC%9D%BC%EC%82%B0%ED%97%88%EC%9C%A0%EC%9E%AC%EB%B3%91%EC%9B%90",
-    "bring": "함께 즐겁게 공부하고 싶은 마음가짐"
+    "bring": "Muchas ganas de aprender y pasarlo bien juntos"
   },
   "meetings": [
     {
@@ -18,149 +18,149 @@
       "ep": 9,
       "level": "A1",
       "emoji": "🏫",
-      "title": "우리 학교",
+      "title": "Mi escuela",
       "es": "¿Cómo es tu escuela?",
       "duration": "12:56",
       "youtube": "OFBu3FQlcew",
       "pdf": "workbook.pdf",
       "workbookHtml": "workbook.html",
-      "topics": ["Mi escuela es grande · hay · tiene", "교실과 선생님 · ¿Cuántos estudiantes hay?", "과목 · Mi asignatura favorita es…", "me gusta / me gustan", "가방 속 물건 · Llevo un cuaderno, un lápiz…", "학교의 하루 · llego, juego, vuelvo, hago mis deberes"],
-      "notice": "A1 학습 순서 11주차, 3단계 '집과 학교'의 두 번째 시간이에요. 이번 주에는 우리 학교와 교실, 좋아하는 과목, 가방 속 물건, 학교의 하루를 스페인어로 말해 봐요. 학생이 아니어도 예전 학교나 지금 다니는 곳으로 말하면 돼요. 교재 마지막 장의 '우리 학교'를 채워 오세요!"
+      "topics": ["Mi escuela es grande · hay · tiene", "La clase y el profesor · ¿Cuántos estudiantes hay?", "Las asignaturas · Mi asignatura favorita es…", "me gusta / me gustan", "En la mochila · Llevo un cuaderno, un lápiz…", "Un día en la escuela · llego, juego, vuelvo, hago mis deberes"],
+      "notice": "Semana 11 del curso A1 y segunda clase de la etapa 3, «La casa y la escuela». Esta semana hablamos de la escuela, la clase, las asignaturas, la mochila y un día normal. ¿No eres estudiante? Puedes hablar de tu antigua escuela o de tu trabajo. Completa «Mi escuela» en la última lección del libro y tráelo a la reunión."
     },
     {
       "date": "2026-12-20",
       "ep": 22,
       "level": "A1",
       "emoji": "🏡",
-      "title": "우리 집 소개하기",
+      "title": "Mi casa",
       "es": "¿Vives en una casa o en un piso?",
       "duration": "8:13",
       "youtube": "WbPHR-Djkew",
       "pdf": "workbook.pdf",
       "workbookHtml": "workbook.html",
-      "topics": ["Vivo en una casa / en un piso", "Mi casa es grande · Mi piso es pequeño", "tiene · hay · Mi casa tiene tres habitaciones", "집 안의 공간 · el salón, la cocina, el baño, el balcón, el jardín", "Mi habitación favorita es… · En mi habitación hay…", "우리 집을 다섯 문장으로 말하기"],
-      "notice": "A1 학습 순서 10주차, 3단계 '집과 학교'를 시작해요. 이번 주에는 어디에 사는지, 집이 큰지 작은지, 방이 몇 개인지, 제일 좋아하는 공간이 어디인지 스페인어로 말해 봐요. 8분짜리라 한 번에 끝까지 들을 수 있어요. 교재 마지막 장의 '우리 집 다섯 문장'을 채워 오시면 모임에서 한 명씩 발표해 볼게요!"
+      "topics": ["Vivo en una casa / en un piso", "Mi casa es grande · Mi piso es pequeño", "tiene · hay · Mi casa tiene tres habitaciones", "Las partes de la casa · el salón, la cocina, el baño, el balcón, el jardín", "Mi habitación favorita es… · En mi habitación hay…", "Describir mi casa en cinco frases"],
+      "notice": "Semana 10 del curso A1. Empezamos la etapa 3, «La casa y la escuela». Esta semana decimos dónde vivimos, si la casa es grande o pequeña, cuántas habitaciones tiene y cuál es nuestro lugar favorito. El episodio dura solo 8 minutos. Completa las cinco frases sobre tu casa en la última lección del libro. ¡En la reunión las presentamos!"
     },
     {
       "date": "2026-12-13",
       "ep": 15,
       "level": "A1",
       "emoji": "🌦️",
-      "title": "날씨 이야기",
+      "title": "El tiempo",
       "es": "¿Qué tiempo hace hoy?",
       "duration": "15:14",
       "youtube": "3dx5ktyTCqM",
       "pdf": "workbook.pdf",
       "workbookHtml": "workbook.html",
-      "topics": ["hace sol · hace calor · hace frío · hace viento", "está nublado · llueve · nieva", "me encanta · prefiero · no me gusta tanto", "사계절 · en verano hace calor", "cuando llueve… · si hace sol…", "우리 도시의 날씨 5~7문장으로 말하기"],
-      "notice": "A1 학습 순서 9주차예요. 이번 주에는 오늘 날씨, 좋아하는 날씨와 계절, 비 오는 날에 하는 일을 스페인어로 말해 봐요. 15분이라 1–6번, 7–11번 두 번에 나눠 들어도 좋아요. 교재 마지막 장의 '우리 도시의 날씨'를 채워 오시면 모임에서 한 명씩 발표해 볼게요!"
+      "topics": ["hace sol · hace calor · hace frío · hace viento", "está nublado · llueve · nieva", "me encanta · prefiero · no me gusta tanto", "Las cuatro estaciones · en verano hace calor", "cuando llueve… · si hace sol…", "El tiempo en mi ciudad en 5–7 frases"],
+      "notice": "Semana 9 del curso A1. Esta semana hablamos del tiempo de hoy, de las estaciones y de qué hacemos cuando llueve. El episodio dura 15 minutos: puedes escucharlo en dos partes, 1–6 y 7–11. Completa «El tiempo en mi ciudad» en la última lección del libro. ¡En la reunión lo presentamos!"
     },
     {
       "date": "2026-12-06",
       "ep": 13,
       "level": "A1",
       "emoji": "🎉",
-      "title": "주말 이야기",
+      "title": "El fin de semana",
       "es": "¿Qué haces el fin de semana?",
       "duration": "10:59",
       "youtube": "dvyyUhlLkDY",
       "pdf": "workbook.pdf",
       "workbookHtml": "workbook.html",
-      "topics": ["el sábado · el domingo · temprano / tarde", "주말 활동 · hago deporte, voy de compras, me encuentro con amigos", "지난 주말 · fui, vi, hice, comí, dormí", "이번 주말 계획 · voy a + 동사원형", "약속 잡기 · ¿Qué te parece si…? ¿A qué hora?", "나의 주말 5~7문장으로 말하기"],
-      "notice": "A1 학습 순서 8주차예요. 지난주 하루 일과에 이어 이번 주에는 주말에 하는 일, 지난 주말에 한 일, 이번 주말 계획을 스페인어로 말해 봐요. 11분짜리라 부담 없이 들을 수 있어요. 교재 마지막 장의 '나의 주말'을 채워 오시면 모임에서 옆 사람과 약속도 잡아 볼게요!"
+      "topics": ["el sábado · el domingo · temprano / tarde", "Actividades · hago deporte, voy de compras, me encuentro con amigos", "El fin de semana pasado · fui, vi, hice, comí, dormí", "Planes para este fin de semana · voy a + infinitivo", "Quedar con alguien · ¿Qué te parece si…? ¿A qué hora?", "Mi fin de semana en 5–7 frases"],
+      "notice": "Semana 8 del curso A1. Esta semana hablamos de qué hacemos el fin de semana, qué hicimos el fin de semana pasado y qué planes tenemos. El episodio dura solo 11 minutos. Completa «Mi fin de semana» en la última lección del libro. ¡En la reunión también hacemos planes con un compañero!"
     },
     {
       "date": "2026-11-29",
       "ep": 5,
       "level": "A1",
       "emoji": "⏰",
-      "title": "나의 하루 일과",
+      "title": "Mi rutina diaria",
       "es": "Me levanto a las siete.",
       "duration": "17:22",
       "youtube": "Tw-c7QKWjco",
       "pdf": "workbook.pdf",
       "workbookHtml": "workbook.html",
-      "topics": ["아침 일과 · me levanto, me ducho, me visto, desayuno", "시간 말하기 · ¿A qué hora …? — A las ocho y media", "voy al trabajo · como · vuelvo a casa · ceno", "me acuesto · duermo ocho horas", "카를로스와 아나의 하루 듣기", "아침부터 밤까지 나의 하루 말하기"],
-      "notice": "A1 학습 순서 7주차예요. 이번 주에는 아침에 일어나서 잠들 때까지 나의 하루를 스페인어로 말해 봐요. 17분이라 두 번에 나눠 들어도 좋아요. 교재 마지막 장의 '나의 하루'를 채워 오시면 모임에서 한 명씩 발표해 볼게요!"
+      "topics": ["Por la mañana · me levanto, me ducho, me visto, desayuno", "La hora · ¿A qué hora …? — A las ocho y media", "voy al trabajo · como · vuelvo a casa · ceno", "me acuesto · duermo ocho horas", "Escuchar · el día de Carlos y el día de Ana", "Contar mi día, de la mañana a la noche"],
+      "notice": "Semana 7 del curso A1. Esta semana contamos nuestro día, desde la mañana hasta la noche. El episodio dura 17 minutos: puedes escucharlo en dos partes. Completa «Mi día» en la última lección del libro. ¡En la reunión lo presentamos!"
     },
     {
       "date": "2026-11-22",
       "ep": 25,
       "level": "A1",
       "emoji": "🗓️",
-      "title": "열두 달과 나의 한 해",
+      "title": "Los doce meses y mi año",
       "es": "Mi cumpleaños es en mayo.",
       "duration": "12:54",
       "youtube": "FaB9N8OTUZk",
       "pdf": "workbook.pdf",
       "workbookHtml": "workbook.html",
-      "topics": ["enero ~ diciembre · en + 달 (en mayo)", "¿Cuándo es tu cumpleaños?", "달마다 날씨 · hace frío / hace calor / llueve", "después de / antes de · 달마다 하는 일", "가장 좋아하는 달 · Quiero viajar en junio", "나의 한 해 5–7문장으로 말하기"],
-      "notice": "A1 학습 순서 6주차예요. 지난주 요일에 이어 이번 주에는 열두 달을 배우고 내 생일과 좋아하는 달을 말해 봐요. 교재 마지막 장의 '나의 한 해'를 채워 오시면 모임에서 한 명씩 발표해 볼게요!"
+      "topics": ["De enero a diciembre · en + mes (en mayo)", "¿Cuándo es tu cumpleaños?", "El tiempo en cada mes · hace frío / hace calor / llueve", "después de / antes de · Qué hago cada mes", "Mi mes favorito · Quiero viajar en junio", "Mi año en 5–7 frases"],
+      "notice": "Semana 6 del curso A1. Después de los días de la semana, aprendemos los doce meses. Hablamos de nuestro cumpleaños y de nuestro mes favorito. Completa «Mi año» en la última lección del libro. ¡En la reunión lo presentamos!"
     },
     {
       "date": "2026-11-15",
       "ep": 23,
       "level": "A1",
       "emoji": "📅",
-      "title": "요일과 나의 일주일",
+      "title": "Los días y mi semana",
       "es": "Hoy es lunes. ¡Por fin es viernes!",
       "duration": "10:22",
       "youtube": "xaFnbcYNnAg",
       "pdf": "workbook.pdf",
       "workbookHtml": "workbook.html",
-      "topics": ["¿Qué día es hoy? — Hoy es lunes", "el lunes (월요일에) · los lunes (월요일마다)", "요일마다 하는 일 · trabajo / hago deporte / veo a mis amigos", "가장 좋아하는 요일과 이유 · porque …", "어제 · 약속 잡기 · ¿Café el miércoles? — Puedo", "나의 일주일 5–7문장으로 말하기"],
-      "notice": "A1 학습 순서 5주차예요. 이번 주에는 요일을 배우고 나의 일주일을 스페인어로 말해 봐요. 10분짜리라 부담 없어요! 교재 마지막 장의 '나의 일주일'을 채워 오시면 모임에서 한 명씩 발표해 볼게요."
+      "topics": ["¿Qué día es hoy? — Hoy es lunes", "el lunes (un lunes) · los lunes (todos los lunes)", "Qué hago cada día · trabajo / hago deporte / veo a mis amigos", "Mi día favorito y por qué · porque …", "Ayer · Quedar con alguien · ¿Café el miércoles? — Puedo", "Mi semana en 5–7 frases"],
+      "notice": "Semana 5 del curso A1. Esta semana aprendemos los días y hablamos de nuestra semana. ¡El episodio dura solo 10 minutos! Completa «Mi semana» en la última lección del libro. En la reunión la presentamos."
     },
     {
       "date": "2026-11-08",
       "ep": 7,
       "level": "A1",
       "emoji": "🤝",
-      "title": "가장 친한 친구 소개하기",
+      "title": "Mi mejor amigo",
       "es": "Mi mejor amigo se llama Pablo.",
       "duration": "23:09",
       "youtube": "cq43MjI7AZE",
       "pdf": "workbook.pdf",
       "workbookHtml": "workbook.html",
-      "topics": ["Mi mejor amigo / mi mejor amiga se llama …", "Tiene … años · Vive en …", "성격과 외모 · Es muy amable / Es alto", "함께 하는 일 · Vemos películas / Salimos juntos", "이유 말하기 · porque me escucha", "라우라와 아나 · 후안과 루이스 이야기 듣기"],
-      "notice": "A1 학습 순서 4주차예요. 이번 주에는 가장 친한 친구를 스페인어로 소개해 봐요. 23분으로 길어서 두 번에 나눠 들어도 좋아요. 교재 마지막 장의 '나의 가장 친한 친구 소개'를 채워 오시면 모임에서 한 명씩 발표해 볼게요!"
+      "topics": ["Mi mejor amigo / mi mejor amiga se llama …", "Tiene … años · Vive en …", "Carácter y aspecto · Es muy amable / Es alto", "Qué hacemos juntos · Vemos películas / Salimos juntos", "Decir por qué · porque me escucha", "Escuchar · Laura y Ana, Juan y Luis"],
+      "notice": "Semana 4 del curso A1. Esta semana presentamos a nuestro mejor amigo o a nuestra mejor amiga. El episodio es largo, dura 23 minutos: puedes escucharlo en dos partes. Completa la presentación de tu mejor amigo en la última lección del libro. ¡En la reunión la compartimos!"
     },
     {
       "date": "2026-11-01",
       "ep": 4,
       "level": "A1",
       "emoji": "👨‍👩‍👧",
-      "title": "가족 소개하기",
+      "title": "Mi familia",
       "es": "Mi familia es pequeña.",
       "duration": "18:18",
       "youtube": "CBW-UM7swwk",
       "pdf": "workbook.pdf",
       "workbookHtml": "workbook.html",
-      "topics": ["Mi familia es grande / pequeña", "부모님 이름 · Mi padre se llama …", "형제자매 · Tengo un hermano / No tengo hermanos", "가족 수 · Somos cuatro", "자녀 · 조부모 · Vivo con mi familia", "라우라와 하비에르의 가족 이야기 듣기"],
-      "notice": "A1 학습 순서 3주차예요. 이번 주에는 스페인어로 가족을 소개해 봐요. 모임 전에 '듣기'를 한 번 듣고, 교재 마지막 장의 '나의 가족 소개'를 채워 오시면 모임에서 한 명씩 발표해 볼게요!"
+      "topics": ["Mi familia es grande / pequeña", "Los padres · Mi padre se llama …", "Los hermanos · Tengo un hermano / No tengo hermanos", "¿Cuántos sois? · Somos cuatro", "Hijos y abuelos · Vivo con mi familia", "Escuchar · las familias de Laura y Javier"],
+      "notice": "Semana 3 del curso A1. Esta semana presentamos a nuestra familia. Antes de la reunión, escucha el episodio una vez y completa la presentación de tu familia en la última lección del libro. ¡En la reunión la compartimos!"
     },
     {
       "date": "2026-10-25",
       "ep": 6,
       "level": "A1",
       "emoji": "🍕",
-      "title": "좋아하는 음식 말하기",
+      "title": "Mi comida favorita",
       "es": "¡Me encanta la pizza!",
       "duration": "21:55",
       "youtube": "F9zOIHrW88M",
       "pdf": "workbook.pdf",
       "workbookHtml": "workbook.html",
-      "topics": ["¿Cuál es tu comida favorita?", "Me gusta / Me encanta / No me gusta", "맛·온도 형용사 (rico, dulce, salado…)", "comer · beber · cenar", "카를로스와 아나 이야기 듣기"],
-      "notice": "이번 주에는 좋아하는 음식을 스페인어로 소개해 봐요. 모임 전에 '듣기'를 한 번 듣고, 교재 마지막 장의 '나의 음식 소개'를 채워 오시면 모임에서 한 명씩 발표해 볼게요!",
+      "topics": ["¿Cuál es tu comida favorita?", "Me gusta / Me encanta / No me gusta", "Sabor y temperatura (rico, dulce, salado…)", "comer · beber · cenar", "Escuchar · las historias de Carlos y Ana"],
+      "notice": "Esta semana hablamos de nuestra comida favorita. Antes de la reunión, escucha el episodio una vez y completa la presentación de tu comida en la última lección del libro. ¡En la reunión la compartimos!",
       "extras": [
         {
           "id": "frutas",
-          "short": "과일 단어",
+          "short": "Frutas",
           "emoji": "🍎",
           "level": "A1",
-          "title": "과일 단어 24개 · 예문",
+          "title": "24 frutas y ejemplos",
           "es": "Vocabulario: Frutas",
-          "channel": "엘라르테 ELArte",
+          "channel": "ELArte",
           "duration": "9:40",
           "youtube": "6lFHRBpwo8k"
         }
@@ -171,14 +171,14 @@
       "ep": 1,
       "level": "A1",
       "emoji": "👋",
-      "title": "스페인어로 자기소개하기",
+      "title": "Me presento",
       "es": "¡Hola! Me llamo…",
       "duration": "11:17",
       "youtube": "Hue5ffnsTLc",
       "pdf": "workbook.pdf",
       "pages": 19,
-      "topics": ["인사하기 · 안부 묻기", "이름 말하기 · 알파벳", "출신 국가 · 직업 · 나이", "숫자 1–60", "짧은 이야기 · 나의 자기소개"],
-      "notice": "인사, 이름, 출신, 직업, 나이로 스페인어 자기소개를 완성해 봐요. 모임 전에 '듣기'를 한 번 들어 오세요!"
+      "topics": ["Saludar · ¿Cómo estás?", "El nombre · el alfabeto", "El país · la profesión · la edad", "Los números del 1 al 60", "Una historia pequeña · Mi presentación"],
+      "notice": "Aprendemos a presentarnos: saludo, nombre, país, profesión y edad. ¡Escucha el episodio una vez antes de la reunión!"
     }
   ]
 }

@@ -1,5 +1,5 @@
 VOCAB = [
-('묻고 답하기', [
+('Preguntar y responder', [
  ('¿Qué haces el fin de semana?', '주말에 뭐 해요?'),
  ('¿Qué haces el sábado / el domingo?', '토요일 / 일요일에 뭐 해요?'),
  ('¿Sales o prefieres quedarte en casa?', '나가요, 아니면 집에 있는 게 좋아요?'),
@@ -9,7 +9,7 @@ VOCAB = [
  ('¿A qué hora? — A las cuatro.', '몇 시에요? — 4시에요.'),
  ('¿Te parece bien?', '괜찮아요?'),
 ]),
-('주말과 때', [
+('El fin de semana y cuándo', [
  ('el fin de semana', '주말'),
  ('el sábado / el domingo', '토요일(에) / 일요일(에)'),
  ('los sábados', '토요일마다'),
@@ -20,7 +20,7 @@ VOCAB = [
  ('este fin de semana', '이번 주말'),
  ('el próximo fin de semana', '다음 주말'),
 ]),
-('기타 표현', [
+('Otras expresiones', [
  ('Un poco cansado/a', '조금 피곤한'),
  ('¡Qué raro!', '신기하네요! 이상하네요!'),
  ('Suena muy bien.', '아주 좋게 들려요.'),
@@ -30,7 +30,7 @@ VOCAB = [
  ('el café de la plaza', '광장에 있는 카페'),
  ('el pasatiempo', '취미'),
 ]),
-('주말 활동 (나: yo)', [
+('Actividades del fin de semana (yo)', [
  ('Hago deporte.', '운동해요.'),
  ('Corro.', '달려요.'),
  ('Monto en bicicleta.', '자전거를 타요.'),
@@ -48,7 +48,7 @@ VOCAB = [
  ('Duermo una siesta.', '낮잠을 자요.'),
  ('Salgo. / Me quedo en casa.', '밖에 나가요. / 집에 있어요.'),
 ]),
-('지난 주말 (과거형)', [
+('El fin de semana pasado (pasado)', [
  ('fui', '갔어요 (ir)'),
  ('vi', '봤어요 (ver)'),
  ('hice', '했어요 (hacer)'),
@@ -57,7 +57,7 @@ VOCAB = [
  ('fue', '…였어요 (ser)'),
  ('Fue muy agradable / divertido.', '아주 즐거웠어요 / 재미있었어요.'),
 ]),
-('계획 (voy a + 동사원형)', [
+('Planes (voy a + infinitivo)', [
  ('Voy a visitar a mi hermana.', '누나(언니)를 보러 갈 거예요.'),
  ('Voy a descansar.', '쉴 거예요.'),
  ('Voy a leer un libro nuevo.', '새 책을 읽을 거예요.'),

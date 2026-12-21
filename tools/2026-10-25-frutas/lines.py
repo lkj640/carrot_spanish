@@ -1,9 +1,9 @@
 # 추가 자료 2: [스페인어 테마별 단어 외우기] 24개의 과일 단어, 예문 | Vocabulario: Frutas (엘라르테 ELArte)
 # https://www.youtube.com/watch?v=6lFHRBpwo8k
 # 영상은 한국어 뜻 → 스페인어 단어 두 번, 예문도 두 번씩 읽어 줘요. 시간은 유튜브 자동 자막이 뜨는 시점 기준.
-SPEAKERS = {"S": "단어", "M": "예문"}
+SPEAKERS = {"S": "Palabra", "M": "Ejemplo"}
 L = [
-    ("H", "1. 과일 단어 24개"),
+    ("H", "1. 24 frutas"),
     ("S", "frutas", "과일"),
     ("S", "la manzana", "사과"),
     ("S", "la naranja", "오렌지"),
@@ -29,7 +29,7 @@ L = [
     ("S", "el melón", "멜론"),
     ("S", "el aguacate", "아보카도"),
     ("S", "la granada", "석류"),
-    ("H", "2. 과일 예문"),
+    ("H", "2. Ejemplos con frutas"),
     ("M", "Una manzana al día mantiene al doctor en la lejanía.", "하루 사과 한 개면 의사가 멀어진다."),
     ("M", "Mi zumo favorito es el zumo de naranja.", "제가 가장 좋아하는 주스는 오렌지 주스예요."),
     ("M", "La mandarina es de color naranja.", "귤은 주황색이에요."),

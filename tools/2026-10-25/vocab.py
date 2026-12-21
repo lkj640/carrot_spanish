@@ -1,5 +1,5 @@
 VOCAB = [
-("묻고 답하기", [
+("Preguntar y responder", [
  ("¿Cuál es tu comida favorita?", "가장 좋아하는 음식이 뭐예요?"),
  ("Mi comida favorita es …", "제가 가장 좋아하는 음식은 …예요"),
  ("¿Cuál es tu bebida favorita?", "가장 좋아하는 음료가 뭐예요?"),
@@ -16,7 +16,7 @@ VOCAB = [
  ("¿Dónde comes …?", "…을 어디서 먹어요?"),
  ("¿Te gusta cocinar?", "요리하는 거 좋아해요?"),
 ]),
-("좋고 싫음의 정도", [
+("Gustos: de más a menos", [
  ("Me encanta …", "…을 정말 좋아해요 (최고!)"),
  ("Me gusta mucho …", "…을 아주 좋아해요"),
  ("Me gusta …", "…을 좋아해요"),
@@ -25,7 +25,7 @@ VOCAB = [
  ("A mí también", "저도요"),
  ("Le gusta … / No le gusta …", "그(녀)는 …을 좋아해요 / 안 좋아해요"),
 ]),
-("음식 (La comida)", [
+("La comida", [
  ("la comida", "음식"), ("la pasta", "파스타"), ("la pizza", "피자"),
  ("el pollo", "닭고기"), ("el arroz", "쌀, 밥"), ("la carne", "고기"),
  ("el pescado", "생선"), ("la ensalada", "샐러드"), ("la sopa", "수프"),
@@ -33,17 +33,17 @@ VOCAB = [
  ("el plátano", "바나나"), ("el chocolate", "초콜릿"), ("el queso", "치즈"),
  ("el helado", "아이스크림"),
 ]),
-("음료 (Las bebidas)", [
+("Las bebidas", [
  ("la bebida", "음료"), ("el café", "커피"), ("el agua", "물 (여성명사지만 el)"),
  ("el jugo de naranja", "오렌지 주스"), ("el té", "차"),
 ]),
-("맛 · 온도 표현", [
+("Sabor y temperatura", [
  ("rico/a", "맛있는"), ("delicioso/a", "아주 맛있는"), ("dulce", "단"),
  ("salado/a", "짠"), ("caliente", "뜨거운, 따뜻한"), ("frío/a", "차가운"),
  ("fresco/a", "신선한"), ("saludable", "건강에 좋은"), ("refrescante", "상쾌한, 시원한"),
  ("¡Qué rico!", "맛있겠다!"),
 ]),
-("먹다 · 마시다 · 언제 · 어디서", [
+("Comer y beber: cuándo y dónde", [
  ("comer → (yo) como", "먹다 → 나는 먹는다"), ("beber → (yo) bebo", "마시다 → 나는 마신다"),
  ("cenar → (yo) ceno", "저녁 먹다 → 나는 저녁을 먹는다"), ("cocinar", "요리하다"),
  ("comemos / comen", "우리는 먹는다 / 그들은 먹는다"),
@@ -53,7 +53,7 @@ VOCAB = [
  ("una vez a la semana", "일주일에 한 번"), ("todos los días", "매일"),
  ("a menudo", "자주"), ("normalmente", "보통"), ("en invierno", "겨울에"),
 ]),
-("기타 표현", [
+("Otras expresiones", [
  ("Hoy hablamos de …", "오늘은 …에 대해 이야기해요"), ("Buena pregunta", "좋은 질문이에요"),
  ("Dime", "말해 봐"), ("Repite, por favor", "따라 해 주세요"), ("Una más", "하나 더"),
  ("Vale / Entendido", "좋아 / 알겠어"), ("Exacto / Exactamente", "맞아요 / 정확해요"),

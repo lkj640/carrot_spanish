@@ -2,9 +2,11 @@
 const CS = (() => {
   const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const todayKST = () => new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Seoul" }).format(new Date()); // YYYY-MM-DD
-  const WD = ["일", "월", "화", "수", "목", "금", "토"];
+  const WD = ["domingo", "lunes", "martes", "miércoles", "jueves", "viernes", "sábado"];
+  const MES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"];
   const parts = d => { const [y, m, dd] = d.split("-").map(Number); return { y, m, d: dd, wd: WD[new Date(Date.UTC(y, m - 1, dd)).getUTCDay()] }; };
-  const fmtDate = d => { const p = parts(d); return `${p.m}월 ${p.d}일 (${p.wd})`; };
+  const fmtDate = d => { const p = parts(d); return `${p.wd}, ${p.d} de ${MES[p.m - 1]}`; };
+  const cap = s => s.charAt(0).toUpperCase() + s.slice(1);
   // 모임 당일은 낮 12시(한국 시간)까지 '오늘 모임'으로 보여 주고, 그 뒤에는 다음 모임을 공지해요.
   const hourKST = () => +new Intl.DateTimeFormat("en-GB", { timeZone: "Asia/Seoul", hour: "2-digit", hour12: false }).format(new Date());
   const isUpcoming = (d, today) => d > today || (d === today && hourKST() < 12);
@@ -19,5 +21,5 @@ const CS = (() => {
     j.meetings.sort((a, b) => a.date.localeCompare(b.date));
     return j;
   }
-  return { esc, todayKST, fmtDate, daysBetween, isUpcoming, store, load };
+  return { esc, cap, todayKST, fmtDate, daysBetween, isUpcoming, store, load };
 })();
