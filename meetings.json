@@ -14,6 +14,34 @@
   },
   "meetings": [
     {
+      "date": "2027-01-10",
+      "ep": 10,
+      "level": "A1",
+      "emoji": "🐶",
+      "title": "Mi animal favorito",
+      "es": "¿Cuál es tu animal favorito?",
+      "duration": "14:20",
+      "youtube": "7hweQZ3zj3A",
+      "pdf": "workbook.pdf",
+      "workbookHtml": "workbook.html",
+      "topics": ["Mi animal favorito es… · Me gusta porque es…", "¿Cómo es? ¿Dónde vive? ¿Qué come?", "Mi mascota · Tengo un perro, se llama Max", "Quiero tener un gato / un conejo", "Comparar · más grande que, no tan grande como", "Mi animal favorito en 5–6 frases"],
+      "notice": "Semana 13 del curso A1. Esta semana hablamos de nuestro animal favorito: cómo es, dónde vive, qué come y por qué nos gusta. El episodio dura 14 minutos: puedes escucharlo en dos partes, 1–5 y 6–12. Completa «Mi animal favorito» en la última lección del libro. Si tienes una mascota, ¡trae una foto a la reunión!"
+    },
+    {
+      "date": "2027-01-03",
+      "ep": 20,
+      "level": "A1",
+      "emoji": "🎨",
+      "title": "Mis aficiones",
+      "es": "¿Qué te gusta hacer en tu tiempo libre?",
+      "duration": "12:27",
+      "youtube": "hnN81MY6RKE",
+      "pdf": "workbook.pdf",
+      "workbookHtml": "workbook.html",
+      "topics": ["Me gusta / Me encanta + infinitivo · leer, cocinar, caminar", "La música · ¿Qué tipo de música te gusta?", "El deporte · Juego al fútbol con mis amigos", "¿Cuándo? · todos los días, los fines de semana, a veces", "Prefiero… · Mi hobby favorito es… porque…", "Mis aficiones en 4–5 frases"],
+      "notice": "Semana 12 del curso A1. Empezamos la etapa 4, «Aficiones, trabajo y país», y el año nuevo. Esta semana hablamos de qué nos gusta hacer en el tiempo libre, cuándo, con quién y por qué. El episodio dura 12 minutos. Completa «Mis aficiones» en la última lección del libro. ¡En la reunión buscamos a alguien con un hobby en común!"
+    },
+    {
       "date": "2026-12-27",
       "ep": 9,
       "level": "A1",
